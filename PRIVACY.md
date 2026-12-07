@@ -2,7 +2,7 @@
 **Last Updated:** November 29, 2026
 
 ## 1. Overview
-This Privacy Policy explains how **Vrak** ("we", "us", or "our") handles information in connection with the **Hexacore** modpack ("the Modpack") and its associated Discord application ("the Discord Application"). We are committed to respecting your privacy and minimizing data processing.
+This Privacy Policy explains how **Vrak** ("we", "us", or "our") handles information in connection with the **LunarCore** modpack ("the Modpack") and its associated Discord application ("the Discord Application"). We are committed to respecting your privacy and minimizing data processing.
 
 ## 2. Information We Collect
 **LunarCore** and its Discord Application are designed primarily for local gameplay and Discord Rich Presence integration.
