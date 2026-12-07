@@ -1,1 +1,1 @@
-# Hexacore-privacy-policy
+Hello this the privacy for my minecraft modpack
