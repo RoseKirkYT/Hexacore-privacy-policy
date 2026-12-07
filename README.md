@@ -1,0 +1,1 @@
+# Hexacore-privacy-policy
