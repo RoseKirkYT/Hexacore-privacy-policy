@@ -29,4 +29,4 @@ The Discord Application is intended only for users who meet the minimum age requ
 ## 8. Contact Us
 If you have any questions or concerns about this Privacy Policy or **LunarCore**, please contact **Vrak**:
 * **Email:** [teamvrak0@gmail.com]
-* **Official Community / Repository:** [https://discord.gg/KuZm294KT, https://github.com/RoseKirkYT, https://www.curseforge.com/members/rosekirkyt]
+* **Official Community / Repository:** [https://discord.gg/Mb6BjcmbS3, https://github.com/RoseKirkYT, https://www.curseforge.com/members/rosekirkyt]
